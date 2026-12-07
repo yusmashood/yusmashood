@@ -43,7 +43,7 @@ A repository documenting my ongoing development of Python programming foundation
 ## Fellowship and professional memberships
 
 - **Learn2Earn Talent Nation Fellowship Programme** — February 2026–Present; Full Stack Software Developer track.
-- **CTDL Advisory Group** — Member
+- **CTDL Advisory Group** — Member; recognised as Modelling Expert on High-Impact Experiential Learning Practices
 - **Trust Advisory** — Member
 
 ## Four complementary skill areas
