@@ -1,10 +1,12 @@
 # Yusuf Mashood Abiodun
 
-**Founder of ProgMap | Knowledge Graphs & Linked Data | Credential Transparency | Aspiring Full-Stack Developer**
+**Full Stack Software Developer | Founder of ProgMap | Knowledge Graphs | Linked Data**
 
-I work at the intersection of education data, knowledge graphs, linked data and software development. My background includes Education Management Information Systems (EMIS), semantic modelling and the development of structured, interoperable education and credential information.
+Computer Science postgraduate and backend-oriented software developer in development, with 17 years of professional experience in Education Management Information Systems (EMIS), including administration of a state-wide education database and participation in EMIS implementation planning and institutionalisation.
 
-I am the founder of **ProgMap**, a discovery and comparison platform that brings educational programmes and paid external experiential learning opportunities together. Initially focused on Nigeria's post-secondary education and training landscape, ProgMap helps learners understand how programmes connect to qualifications, skills, occupations and workplace learning.
+I am the founder of **ProgMap**, where I am developing a connected programme information model grounded in knowledge graphs, linked data, CTDL and Schema.org. Its first application focuses on discovering and comparing post-secondary education and training programmes and understanding their connections to qualifications, skills, occupations and paid external experiential learning.
+
+My current technical development focus includes Python (intermediate; currently developing), REST API design and development, FastAPI, structured and graph-oriented data modelling, RDF and linked data, supported by working knowledge of React and TypeScript.
 
 ## Featured projects
 
