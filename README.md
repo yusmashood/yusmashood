@@ -1,56 +1,53 @@
-# Hi, I'm @yusmashood 👋
+# Hi, I'm Yusuf Mashood Abiodun 👋
 
-I work at the intersection of **education, technology, data, and software development**. My interests include education technology, credential transparency, knowledge graphs, experiential learning, and building digital tools that help people make better education and career decisions.
+I work with **knowledge graphs, linked data, semantic modelling, and digital information infrastructure**. My work focuses on structuring connected information so that complex domains can be represented, linked, validated, and used more effectively.
 
-I'm also developing my skills as a **full-stack software developer**, learning by building and improving real projects.
+I am the founder of **ProgMap**, an initiative to develop connected information infrastructure for post-secondary education and training. I am also developing my software engineering skills through practical project work.
 
 ## Featured projects
 
 ### 1. [ProgMap](https://github.com/yusmashood/progmap)
+
 **Connected information infrastructure for post-secondary education and training.**
 
-ProgMap connects educational programmes, institutions, qualifications, skills, occupations, credentials, and experiential learning opportunities. Its first application focuses on programme discovery and comparison, with a longer-term goal of supporting evidence-based education and career decisions.
+ProgMap aims to connect educational programmes, providers, qualifications, credentials, skills, occupations, and experiential learning opportunities. Programme discovery and comparison are its first application.
 
-- [Open the ProgMap application](https://progmap.ai.studio/)
-- [Application Profile](https://github.com/yusmashood/ProgMap-Application-Profile) — draft data model and property catalogue.
-- [SHACL Shapes](https://github.com/yusmashood/ProgMap-SHACL-Shapes) — separate repository for the draft SHACL validation scaffold.
+- [Open the ProgMap demo](https://progmap.ai.studio/)
+- [ProgMap Application Profile](https://github.com/yusmashood/ProgMap-Application-Profile) — draft application profile and property catalogue.
+- [ProgMap SHACL Shapes](https://github.com/yusmashood/ProgMap-SHACL-Shapes) — separate repository containing the current SHACL generation scaffold.
 
-**Status:** Active development. The Application Profile and SHACL materials are currently drafts/scaffolds.
+**Status:** Active development. The Application Profile is a draft, and the SHACL repository contains a generation scaffold rather than production validation shapes.
 
 ### 2. NQCP — Credential Transparency and Interoperability
-Technical work on a Nigerian qualifications and credentials transparency model, including an application profile and validation specifications.
 
-The work draws on standards and frameworks such as CTDL, CTDL-ASN, QData, the European Learning Model (ELM), and the ACQF Qualifications and Credentials Platform (ACQF-QCP).
+Technical specification work exploring a Nigerian qualifications and credentials transparency model. The work draws on CTDL, CTDL-ASN, QData, the European Learning Model (ELM), and the African Continental Qualifications Framework Qualifications and Credentials Platform (ACQF-QCP).
 
 **Status:** Earlier technical specification work; further development and reconciliation remain.
 
 ### 3. CTDL High-Impact Practices (HIPs) Graph / HIPO
-A knowledge-graph initiative exploring how high-impact educational practices can be represented using the Credential Transparency Description Language (CTDL).
 
-The model considers learning experiences such as internships, service learning, undergraduate research, capstone projects, and first-year experiences, alongside learning outcomes, quality dimensions, and equity considerations.
+A research and modelling initiative exploring how high-impact educational practices can be represented using the Credential Transparency Description Language (CTDL). The scope includes internships, service learning, undergraduate research, capstone projects, and first-year experiences, alongside learning outcomes, quality dimensions, and equity considerations.
 
 **Status:** Research and model-development initiative.
 
 ### 4. [Python Learning Journey](https://github.com/yusmashood/Python)
-A repository for documenting my Python learning journey through programming exercises and practical projects.
+
+A repository for documenting my Python learning through programming exercises and practical projects.
 
 **Status:** Ongoing learning.
 
-## Areas I'm exploring
+## Areas of focus
 
-- Full-stack software development
-- Education technology and education management information systems
-- Knowledge graphs, linked data, and semantic modelling
+- Knowledge graphs and linked data
+- Semantic modelling and data interoperability
 - Credential and qualification transparency
-- Experiential learning and education-to-work pathways
-- Data modelling, interoperability, and validation
+- Educational programme and experiential learning data
+- Software development and data-driven applications
 
 ## Technologies and standards
 
-**Development:** Python (learning), TypeScript, React, Vite
-
-**Data and semantic technologies:** RDF, Turtle, JSON-LD, SHACL
-
+**Development:** Python, TypeScript, React, Vite  
+**Semantic technologies:** RDF, Turtle, JSON-LD, SHACL  
 **Education data standards and frameworks:** CTDL, CTDL-ASN, Schema.org, ACQF-QCP, European Learning Model (ELM)
 
-I'm continuously learning, building, documenting, and refining these projects. Thanks for visiting my GitHub profile!
+I value clear technical documentation, interoperable data models, and building practical systems from well-defined information structures.
