@@ -46,23 +46,28 @@ A repository documenting my ongoing development of Python programming foundation
 - **CTDL Advisory Group** — Member
 - **Trust Advisory** — Member
 
-## Areas of focus
+## Four complementary skill areas
 
-- Full-stack application development
-- Python, REST API design and development, and FastAPI
-- React, TypeScript and JavaScript
-- Data modelling, NoSQL concepts and knowledge graphs
-- RDF, linked data and semantic interoperability
-- Credential and qualification transparency
+### 1. Full-Stack Software Development
+Python (intermediate; currently developing), REST API design and development, FastAPI, React, TypeScript, JavaScript, Vite, Git and GitHub.
 
-## Standards and technologies
+### 2. Knowledge Graphs and Semantic Technologies
+Knowledge graphs, graph-oriented data modelling, linked data, RDF, JSON-LD, Turtle, SHACL, CTDL and Schema.org.
 
-**Application development:** Python (intermediate; currently developing), FastAPI, REST API design, React, TypeScript, JavaScript, Vite  
-**Data and semantic technologies:** Knowledge graphs, NoSQL concepts, graph-oriented data modelling, RDF, Turtle, JSON-LD, SHACL  
-**Education data standards:** CTDL, CTDL-ASN, Schema.org, ACQF-QCP, European Learning Model (ELM), QData  
-**Tools:** Git, GitHub, Vercel
+### 3. Experiential Learning and High-Impact Practices
+High-Impact Educational Practices (HIPs), experiential learning modelling, work-based learning, internships, service learning, undergraduate research, capstone projects, and the representation of learning opportunities and outcomes.
 
-*My backend, API and NoSQL/graph data implementation skills are active development areas. The public ProgMap site is currently a frontend demonstration and does not yet provide production backend services.*
+### 4. Education Data and Credential Interoperability
+Education Management Information Systems (EMIS), education data management, credential transparency, credential and qualification data modelling, CTDL-ASN, QData, ACQF-QCP and the European Learning Model (ELM).
+
+## Standards, technologies and tools
+
+**Application development:** Python, FastAPI, REST API design, React, TypeScript, JavaScript, Vite  
+**Data and semantic technologies:** Knowledge graphs, graph-oriented data modelling, RDF, Turtle, JSON-LD, SHACL, linked data  
+**Education and credential standards:** CTDL, CTDL-ASN, Schema.org, ACQF-QCP, European Learning Model (ELM), QData  
+**Developer tools:** Git, GitHub, Vercel
+
+*My backend, API and NoSQL/graph data implementation skills are active development areas. The public ProgMap site is currently a frontend demonstration and does not yet provide production backend services. HIPs and experiential learning are areas of domain knowledge and modelling work.*
 
 ## Connect
 
