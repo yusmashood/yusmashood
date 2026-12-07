@@ -46,17 +46,19 @@ A repository documenting my ongoing development of Python programming foundation
 
 ## Areas of focus
 
-- Knowledge graphs, RDF and linked data
-- Semantic modelling and data interoperability
+- Backend development: Python, REST API design and FastAPI (current development focus)
+- NoSQL concepts, knowledge graphs, graph-oriented data modelling and RDF
+- Semantic modelling, linked data and data interoperability
 - Credential and qualification transparency
-- Educational programme and experiential learning data
-- React, TypeScript, Python and frontend application development
+- React and TypeScript for supporting frontend development
 
 ## Standards and technologies
 
 **Education data standards:** CTDL, CTDL-ASN, Schema.org, ACQF-QCP, European Learning Model (ELM), QData  
-**Semantic technologies:** RDF, Turtle, JSON-LD, SHACL  
-**Development:** React, TypeScript, JavaScript, Vite, Python  
+**Backend development focus:** Python (intermediate; currently developing), REST API design, FastAPI  
+**NoSQL and graph data:** Knowledge graphs, graph-oriented data modelling, RDF, linked data  
+**Semantic technologies and standards:** Turtle, JSON-LD, SHACL, CTDL, CTDL-ASN, Schema.org, ACQF-QCP, ELM, QData  
+**Supporting frontend:** React, TypeScript, JavaScript, Vite  
 **Tools:** Git, GitHub, Vercel
 
 ## Connect
