@@ -57,4 +57,5 @@ A repository documenting my ongoing development of Python programming foundation
 - **Email:** [abiodunyusufmashood@gmail.com](mailto:abiodunyusufmashood@gmail.com)
 - **LinkedIn:** [Yusuf Abiodun](https://www.linkedin.com/in/yusuf-abiodun-879612450/)
 - **Portfolio:** [yusmashood.vercel.app](https://yusmashood.vercel.app/)
+- **CV:** [View ATS-friendly CV](https://github.com/yusmashood/Portfolio/blob/main/CV.md)
 - **ProgMap:** [progmap.vercel.app](https://progmap.vercel.app/)
