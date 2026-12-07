@@ -2,11 +2,11 @@
 
 **Full Stack Software Developer | Founder of ProgMap | Knowledge Graphs | Linked Data**
 
-Computer Science postgraduate and backend-oriented software developer in development, with 17 years of professional experience in Education Management Information Systems (EMIS), including administration of a state-wide education database and participation in EMIS implementation planning and institutionalisation.
+Computer Science postgraduate and Full Stack Software Developer, with 17 years of professional experience in Education Management Information Systems (EMIS), including administration of a state-wide education database and participation in EMIS implementation planning and institutionalisation.
 
 I am the founder of **ProgMap**, where I am developing a connected programme information model grounded in knowledge graphs, linked data, CTDL and Schema.org. Its first application focuses on discovering and comparing post-secondary education and training programmes and understanding their connections to qualifications, skills, occupations and paid external experiential learning.
 
-My current technical development focus includes Python (intermediate; currently developing), REST API design and development, FastAPI, structured and graph-oriented data modelling, RDF and linked data, supported by working knowledge of React and TypeScript.
+My software development work focuses on building full-stack applications using Python, REST API design and development, FastAPI, React and TypeScript, alongside structured and graph-oriented data modelling, RDF and linked data. I am continuing to develop my practical full-stack engineering capabilities through project-based learning and implementation.
 
 ## Featured projects
 
@@ -42,26 +42,27 @@ A repository documenting my ongoing development of Python programming foundation
 
 ## Fellowship and professional memberships
 
-- **Learn2Earn Talent Nation Fellowship Programme** — February 2026–Present
+- **Learn2Earn Talent Nation Fellowship Programme** — February 2026–Present; Full Stack Software Developer track.
 - **CTDL Advisory Group** — Member
 - **Trust Advisory** — Member
 
 ## Areas of focus
 
-- Backend development: Python, REST API design and FastAPI (current development focus)
-- NoSQL concepts, knowledge graphs, graph-oriented data modelling and RDF
-- Semantic modelling, linked data and data interoperability
+- Full-stack application development
+- Python, REST API design and development, and FastAPI
+- React, TypeScript and JavaScript
+- Data modelling, NoSQL concepts and knowledge graphs
+- RDF, linked data and semantic interoperability
 - Credential and qualification transparency
-- React and TypeScript for supporting frontend development
 
 ## Standards and technologies
 
+**Application development:** Python (intermediate; currently developing), FastAPI, REST API design, React, TypeScript, JavaScript, Vite  
+**Data and semantic technologies:** Knowledge graphs, NoSQL concepts, graph-oriented data modelling, RDF, Turtle, JSON-LD, SHACL  
 **Education data standards:** CTDL, CTDL-ASN, Schema.org, ACQF-QCP, European Learning Model (ELM), QData  
-**Backend development focus:** Python (intermediate; currently developing), REST API design, FastAPI  
-**NoSQL and graph data:** Knowledge graphs, graph-oriented data modelling, RDF, linked data  
-**Semantic technologies and standards:** Turtle, JSON-LD, SHACL, CTDL, CTDL-ASN, Schema.org, ACQF-QCP, ELM, QData  
-**Supporting frontend:** React, TypeScript, JavaScript, Vite  
 **Tools:** Git, GitHub, Vercel
+
+*My backend, API and NoSQL/graph data implementation skills are active development areas. The public ProgMap site is currently a frontend demonstration and does not yet provide production backend services.*
 
 ## Connect
 
