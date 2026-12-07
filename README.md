@@ -27,6 +27,13 @@ Research and modelling work exploring how internships, service learning, undergr
 ### [Python Learning Journey](https://github.com/yusmashood/Python)
 A repository documenting my ongoing development of Python programming foundations.
 
+## Professional Experience
+
+**Kwara State Universal Basic Education Board (SUBEB), Ilorin, Nigeria**
+
+- **EMIS Desk Officer** | 2011–2024 — Managed and administered the EMIS database for all public basic education schools in Kwara State.
+- **Deputy Lead Person, World Bank SESP Project EMIS Component Implementation Team** | 2007–2011 — Contributed to planning and institutionalising EMIS at the Board and Kwara State Ministry of Education.
+
 ## Education
 
 **MSc, Computer Science** — University of Ilorin, Nigeria | 2013
