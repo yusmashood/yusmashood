@@ -1,53 +1,60 @@
-# Hi, I'm Yusuf Mashood Abiodun 👋
+# Yusuf Mashood Abiodun
 
-I work with **knowledge graphs, linked data, semantic modelling, and digital information infrastructure**. My work focuses on structuring connected information so that complex domains can be represented, linked, validated, and used more effectively.
+**Founder of ProgMap | Knowledge Graphs & Linked Data | Credential Transparency | Aspiring Full-Stack Developer**
 
-I am the founder of **ProgMap**, an initiative to develop connected information infrastructure for post-secondary education and training. I am also developing my software engineering skills through practical project work.
+I work at the intersection of education data, knowledge graphs, linked data and software development. My background includes Education Management Information Systems (EMIS), semantic modelling and the development of structured, interoperable education and credential information.
+
+I am the founder of **ProgMap**, a discovery and comparison platform that brings educational programmes and paid external experiential learning opportunities together. Initially focused on Nigeria's post-secondary education and training landscape, ProgMap helps learners understand how programmes connect to qualifications, skills, occupations and workplace learning.
 
 ## Featured projects
 
-### 1. [ProgMap](https://github.com/yusmashood/progmap)
+### [ProgMap](https://progmap.vercel.app/)
+A discovery and comparison platform for educational programmes and paid external experiential learning opportunities.
 
-**Connected information infrastructure for post-secondary education and training.**
-
-ProgMap aims to connect educational programmes, providers, qualifications, credentials, skills, occupations, and experiential learning opportunities. Programme discovery and comparison are its first application.
-
-- [Open the ProgMap demo](https://progmap.ai.studio/)
+- [Live platform](https://progmap.vercel.app/)
+- [Frontend demonstration repository](https://github.com/yusmashood/progmap-frontend-demo)
 - [ProgMap Application Profile](https://github.com/yusmashood/ProgMap-Application-Profile) — draft application profile and property catalogue.
-- [ProgMap SHACL Shapes](https://github.com/yusmashood/ProgMap-SHACL-Shapes) — separate repository containing the current SHACL generation scaffold.
+- [ProgMap SHACL Shapes](https://github.com/yusmashood/ProgMap-SHACL-Shapes) — SHACL specification and generation scaffold.
 
-**Status:** Active development. The Application Profile is a draft, and the SHACL repository contains a generation scaffold rather than production validation shapes.
+**Development status:** The live site is a frontend demonstration. Backend services, production data infrastructure and operational integrations remain under development.
 
-### 2. NQCP — Credential Transparency and Interoperability
+### Credential transparency and interoperability
+Earlier technical specification work exploring Nigerian qualifications and credentials transparency, drawing on CTDL, CTDL-ASN, QData, ACQF-QCP and the European Learning Model (ELM).
 
-Technical specification work exploring a Nigerian qualifications and credentials transparency model. The work draws on CTDL, CTDL-ASN, QData, the European Learning Model (ELM), and the African Continental Qualifications Framework Qualifications and Credentials Platform (ACQF-QCP).
+### CTDL High-Impact Practices (HIPs) Graph / HIPO
+Research and modelling work exploring how internships, service learning, undergraduate research, capstones and other high-impact practices can be represented using CTDL.
 
-**Status:** Earlier technical specification work; further development and reconciliation remain.
+### [Python Learning Journey](https://github.com/yusmashood/Python)
+A repository documenting my ongoing development of Python programming foundations.
 
-### 3. CTDL High-Impact Practices (HIPs) Graph / HIPO
+## Education
 
-A research and modelling initiative exploring how high-impact educational practices can be represented using the Credential Transparency Description Language (CTDL). The scope includes internships, service learning, undergraduate research, capstone projects, and first-year experiences, alongside learning outcomes, quality dimensions, and equity considerations.
+**MSc, Computer Science** — University of Ilorin, Nigeria | 2013
 
-**Status:** Research and model-development initiative.
+## Fellowship and professional memberships
 
-### 4. [Python Learning Journey](https://github.com/yusmashood/Python)
-
-A repository for documenting my Python learning through programming exercises and practical projects.
-
-**Status:** Ongoing learning.
+- **Learn2Earn Talent Nation Fellowship Programme** — February 2026–Present
+- **CTDL Advisory Group** — Member
+- **Trust Advisory** — Member
 
 ## Areas of focus
 
-- Knowledge graphs and linked data
+- Knowledge graphs, RDF and linked data
 - Semantic modelling and data interoperability
 - Credential and qualification transparency
 - Educational programme and experiential learning data
-- Software development and data-driven applications
+- React, TypeScript, Python and frontend application development
 
-## Technologies and standards
+## Standards and technologies
 
-**Development:** Python, TypeScript, React, Vite  
+**Education data standards:** CTDL, CTDL-ASN, Schema.org, ACQF-QCP, European Learning Model (ELM), QData  
 **Semantic technologies:** RDF, Turtle, JSON-LD, SHACL  
-**Education data standards and frameworks:** CTDL, CTDL-ASN, Schema.org, ACQF-QCP, European Learning Model (ELM)
+**Development:** React, TypeScript, JavaScript, Vite, Python  
+**Tools:** Git, GitHub, Vercel
 
-I value clear technical documentation, interoperable data models, and building practical systems from well-defined information structures.
+## Connect
+
+- **Email:** [abiodunyusufmashood@gmail.com](mailto:abiodunyusufmashood@gmail.com)
+- **LinkedIn:** [Yusuf Abiodun](https://www.linkedin.com/in/yusuf-abiodun-879612450/)
+- **Portfolio:** [yusmashood.vercel.app](https://yusmashood.vercel.app/)
+- **ProgMap:** [progmap.vercel.app](https://progmap.vercel.app/)
